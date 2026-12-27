@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="400" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EBF3F0"/>
+      <stop offset="100%" stop-color="#F8F6F0"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEAE5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg3)"/>
+  <!-- Desk surface -->
+  <rect x="0" y="184" width="400" height="56" fill="#EFECE3"/>
+  <line x1="0" y1="184" x2="400" y2="184" stroke="#DCEAE5" stroke-width="1.5"/>
+  <!-- Contact shadows -->
+  <ellipse cx="176" cy="196" rx="92" ry="9" fill="#153F38" fill-opacity="0.09"/>
+  <ellipse cx="304" cy="198" rx="34" ry="7" fill="#153F38" fill-opacity="0.1"/>
+  <!-- Desktop display -->
+  <rect x="86" y="42" width="180" height="118" rx="12" fill="#153F38"/>
+  <rect x="94" y="50" width="164" height="102" rx="7" fill="url(#screenGrad)"/>
+  <!-- Stand -->
+  <path d="M164 160H188L194 190H158L164 160Z" fill="#81AC9F"/>
+  <rect x="142" y="189" width="68" height="6" rx="3" fill="#5D877B"/>
+  <!-- Minimal editorial layout lines inside desktop -->
+  <rect x="108" y="64" width="64" height="8" rx="4" fill="#81AC9F" fill-opacity="0.7"/>
+  <rect x="108" y="80" width="132" height="5" rx="2.5" fill="#153F38" fill-opacity="0.16"/>
+  <rect x="108" y="92" width="108" height="5" rx="2.5" fill="#153F38" fill-opacity="0.12"/>
+  <rect x="108" y="110" width="54" height="26" rx="6" fill="#FFFFFF" stroke="#81AC9F" stroke-opacity="0.35"/>
+  <rect x="170" y="110" width="70" height="26" rx="6" fill="#81AC9F" fill-opacity="0.22"/>
+  <!-- Smartphone leaning beside monitor -->
+  <rect x="276" y="82" width="56" height="112" rx="12" fill="#153F38"/>
+  <rect x="281" y="89" width="46" height="98" rx="8" fill="url(#screenGrad)"/>
+  <rect x="294" y="94" width="20" height="3" rx="1.5" fill="#81AC9F" fill-opacity="0.5"/>
+  <rect x="289" y="108" width="30" height="20" rx="5" fill="#81AC9F" fill-opacity="0.35"/>
+  <rect x="289" y="135" width="30" height="5" rx="2.5" fill="#153F38" fill-opacity="0.18"/>
+  <rect x="289" y="146" width="22" height="5" rx="2.5" fill="#153F38" fill-opacity="0.14"/>
+  <!-- Subtle champagne gold sync arc -->
+  <path d="M242 74C260 66 278 68 292 78" stroke="#C3A06A" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+  <circle cx="295" cy="80" r="3" fill="#C3A06A"/>
+</svg>

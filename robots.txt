@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qinyuntjichang.cyou/sitemap.xml

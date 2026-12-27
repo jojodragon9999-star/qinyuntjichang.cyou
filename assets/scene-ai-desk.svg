@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <defs>
+    <linearGradient id="wallMorning" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="100%" stop-color="#E4EFEA"/>
+    </linearGradient>
+    <linearGradient id="skyWindow" x1="160" y1="20" x2="360" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCEAE5"/>
+      <stop offset="60%" stop-color="#EFF6F3"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="140" y1="40" x2="480" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#wallMorning)"/>
+  <!-- Arched sunlit window -->
+  <path d="M96 248V122C96 64 143 18 201 18C259 18 306 64 306 122V248H96Z" fill="url(#skyWindow)"/>
+  <path d="M96 248V122C96 64 143 18 201 18C259 18 306 64 306 122V248" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- Soft clouds outside window -->
+  <path d="M116 146C146 130 184 134 212 146C240 158 272 152 292 140" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-opacity="0.82"/>
+  <path d="M138 104C166 94 204 98 232 108" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-opacity="0.65"/>
+  <!-- Window muntin -->
+  <line x1="201" y1="18" x2="201" y2="248" stroke="#F8F6F0" stroke-width="4"/>
+  <line x1="96" y1="150" x2="306" y2="150" stroke="#F8F6F0" stroke-width="4"/>
+  <!-- Natural diagonal sunlight cast across wall & desk -->
+  <polygon points="306,80 560,248 390,360 170,248" fill="url(#sunBeam)"/>
+  <!-- Wooden / stone editorial desk -->
+  <rect x="0" y="246" width="640" height="114" fill="#ECE7DC"/>
+  <rect x="0" y="246" width="640" height="6" fill="#F8F6F0"/>
+  <!-- Laptop on desk -->
+  <ellipse cx="404" cy="274" rx="124" ry="12" fill="#153F38" fill-opacity="0.09"/>
+  <rect x="316" y="138" width="176" height="114" rx="10" fill="#153F38"/>
+  <rect x="323" y="145" width="162" height="100" rx="6" fill="#F8F6F0"/>
+  <!-- Clean prompt/document lines on laptop screen -->
+  <rect x="337" y="160" width="76" height="8" rx="4" fill="#81AC9F"/>
+  <rect x="337" y="178" width="130" height="6" rx="3" fill="#153F38" fill-opacity="0.16"/>
+  <rect x="337" y="191" width="114" height="6" rx="3" fill="#153F38" fill-opacity="0.12"/>
+  <rect x="337" y="204" width="92" height="6" rx="3" fill="#153F38" fill-opacity="0.12"/>
+  <rect x="337" y="220" width="52" height="14" rx="7" fill="#DCEAE5"/>
+  <path d="M294 252H514L526 266H282L294 252Z" fill="#81AC9F"/>
+  <rect x="282" y="266" width="244" height="5" rx="2.5" fill="#5D877B"/>
+  <!-- Celadon ceramic mug -->
+  <rect x="196" y="216" width="38" height="44" rx="8" fill="#81AC9F"/>
+  <path d="M234 226H241C245 226 248 229 248 234V242C248 247 245 250 241 250H234" stroke="#81AC9F" stroke-width="4"/>
+  <line x1="204" y1="224" x2="204" y2="252" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Brass lamp accent -->
+  <circle cx="556" cy="242" r="18" fill="#C3A06A" fill-opacity="0.28"/>
+  <path d="M556 266V190C556 172 544 164 530 164" stroke="#C3A06A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M512 164H546L540 182H518L512 164Z" fill="#C3A06A"/>
+</svg>

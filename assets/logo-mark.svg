@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" fill="none">
+  <!-- Two slightly tilted ladder rails + one cloud arc, legible at 24px -->
+  <path d="M12.5 30L17.2 6" stroke="#153F38" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M21.5 30L26.2 6" stroke="#81AC9F" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M14.3 21.5H23.1M15.7 14.5H24.5" stroke="#153F38" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M6.5 25.5C9.2 21.5 14.8 20.8 18.8 22.8C22.4 24.6 26.8 24.2 30 21.2" stroke="#C3A06A" stroke-width="2.1" stroke-linecap="round"/>
+</svg>

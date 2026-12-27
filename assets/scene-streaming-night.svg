@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <defs>
+    <linearGradient id="nightWall" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#173B35"/>
+      <stop offset="100%" stop-color="#244E46"/>
+    </linearGradient>
+    <radialGradient id="projGlow" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#DCEAE5" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#173B35" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screenCinema" x1="140" y1="54" x2="500" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F6F0"/>
+      <stop offset="55%" stop-color="#E2EEEA"/>
+      <stop offset="100%" stop-color="#C6DDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#nightWall)"/>
+  <rect width="640" height="360" fill="url(#projGlow)"/>
+  <!-- Projected frame on warm plaster wall -->
+  <rect x="132" y="48" width="376" height="202" rx="10" fill="url(#screenCinema)"/>
+  <!-- Soft scenic hills & twilight clouds inside projection -->
+  <path d="M132 192C206 164 274 176 344 196C408 214 462 190 508 176V240C508 245.5 503.5 250 498 250H142C136.5 250 132 245.5 132 240V192Z" fill="#81AC9F" fill-opacity="0.45"/>
+  <path d="M132 216C212 198 308 224 398 212C446 206 482 212 508 218V240C508 245.5 503.5 250 498 250H142C136.5 250 132 245.5 132 240V216Z" fill="#153F38" fill-opacity="0.28"/>
+  <circle cx="430" cy="108" r="22" fill="#FFFFFF" fill-opacity="0.82"/>
+  <path d="M188 122C222 108 264 112 296 124" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-opacity="0.78"/>
+  <!-- Minimal playback progress line -->
+  <rect x="164" y="228" width="312" height="4" rx="2" fill="#153F38" fill-opacity="0.16"/>
+  <rect x="164" y="228" width="136" height="4" rx="2" fill="#153F38"/>
+  <circle cx="300" cy="230" r="5" fill="#C3A06A"/>
+  <!-- Low console cabinet at bottom -->
+  <rect x="0" y="294" width="640" height="66" fill="#112E29"/>
+  <rect x="84" y="286" width="472" height="12" rx="4" fill="#2A584F"/>
+  <!-- Compact projector silhouette with warm brass lens ring -->
+  <rect x="276" y="266" width="88" height="22" rx="6" fill="#F8F6F0" fill-opacity="0.9"/>
+  <circle cx="344" cy="277" r="6" fill="#153F38" stroke="#C3A06A" stroke-width="2"/>
+  <!-- Ambient warm floor lamp dot -->
+  <circle cx="88" cy="264" r="14" fill="#C3A06A" fill-opacity="0.32"/>
+  <circle cx="88" cy="264" r="6" fill="#E8CFA0"/>
+</svg>

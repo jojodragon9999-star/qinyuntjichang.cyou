@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="400" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF4F1"/>
+      <stop offset="100%" stop-color="#F8F6F0"/>
+    </linearGradient>
+    <linearGradient id="glazeRail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9BC1B5"/>
+      <stop offset="45%" stop-color="#81AC9F"/>
+      <stop offset="100%" stop-color="#5E8A7D"/>
+    </linearGradient>
+    <linearGradient id="glazeRung" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B9D6CD"/>
+      <stop offset="50%" stop-color="#81AC9F"/>
+      <stop offset="100%" stop-color="#588276"/>
+    </linearGradient>
+    <linearGradient id="goldJoint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFC496"/>
+      <stop offset="100%" stop-color="#B08A52"/>
+    </linearGradient>
+    <radialGradient id="sun1" cx="22%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DCEAE5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg1)"/>
+  <rect width="400" height="240" fill="url(#sun1)"/>
+  <!-- Soft diagonal wall shadow -->
+  <path d="M168 32L218 225L296 225L246 32Z" fill="#153F38" fill-opacity="0.06"/>
+  <!-- Close-up celadon ladder rails -->
+  <path d="M118 232L160 18" stroke="url(#glazeRail)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M258 232L300 18" stroke="url(#glazeRail)" stroke-width="18" stroke-linecap="round"/>
+  <!-- Specular glaze lines -->
+  <path d="M114 226L155 24" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <path d="M254 226L295 24" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <!-- Two close-up rungs -->
+  <rect x="143" y="80" width="144" height="14" rx="7" fill="url(#glazeRung)"/>
+  <rect x="129" y="152" width="144" height="14" rx="7" fill="url(#glazeRung)"/>
+  <!-- Specular highlight on rungs -->
+  <line x1="154" y1="84" x2="276" y2="84" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="156" x2="262" y2="156" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round"/>
+  <!-- Champagne gold metal brackets -->
+  <circle cx="147" cy="87" r="4.5" fill="url(#goldJoint)"/>
+  <circle cx="283" cy="87" r="4.5" fill="url(#goldJoint)"/>
+  <circle cx="133" cy="159" r="4.5" fill="url(#goldJoint)"/>
+  <circle cx="269" cy="159" r="4.5" fill="url(#goldJoint)"/>
+  <!-- Subtle morning mist ribbon -->
+  <path d="M36 206C98 186 164 214 238 198C294 186 340 194 374 184" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="10" stroke-linecap="round"/>
+</svg>
